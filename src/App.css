@@ -1,0 +1,31 @@
+/**AreaChart and Barchart**/
+
+
+/* .app {
+  height: 100vh;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  background: #f4f6f8;
+}
+
+.chart-container {
+  width: 500px;
+  height: 300px;
+} */
+
+
+
+/**DoughnutChart**/
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+}
+
+.chart-container {
+  width: 400px;
+  height: 400px;
+}
